@@ -74,7 +74,7 @@ def main():
     print(df[['name', 'score']].head())
 
     # 6) Boolean flags array slicing (select active users)
-    flags = df['active'] == True
+    flags = df['active']
     print('\nBoolean flags (active users):')
     print(flags.value_counts(dropna=False))
     print(df[flags])
