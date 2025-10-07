@@ -1,0 +1,11 @@
+user_id,name,age,signup_date,score,country,active
+1,Alice,29,2021-05-21,85.5,USA,True
+2,Bob,35,2020-11-03,72.0,USA,True
+3,Charlie,,2019-07-15,NaN,UK,False
+4,Dana,42,invalid-date,95.0,,True
+5,Eve,27,2022-01-08,88.3,Canada,True
+6,Frank,35,2020-11-03,72.0,USA,True
+7,Gina,23,2023-03-30,not-a-number,Mexico,False
+8,Henry,31,2021-12-12,66.7,,False
+9,Ivy,,2020-02-20,54.2,Canada,True
+10,Jack,45,2018-08-09,41.0,USA,True
